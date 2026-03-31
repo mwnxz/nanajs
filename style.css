@@ -1,0 +1,127 @@
+*{
+    margin: 0%; padding: 0; 
+}
+body {
+    background-color: rgb(236, 208, 236);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.nana {
+    text-align: center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 20px 40px;
+    background-color: rgb(70, 29, 58);;
+    color: rgb(237, 237, 236);
+}
+.pers{
+    text-align: center;
+    font-size: 50px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(70, 29, 58);
+}
+.card{
+    text-align: center;
+    font-size: 0;
+    margin-bottom: 40px;
+}
+.nanaO, .nanaK, .ren {
+    display: inline-block;
+    vertical-align: top;
+    width: 280px;
+    background-color: rgb(219, 163, 208);
+    border: 1px solid rgb(126, 42, 83);
+    border-radius: 10px; 
+    padding: 15px; 
+    margin: 0 10px 20px;
+    font-size: 16px;
+}
+.nanaO h3, .nanaK h3, .ren h3{
+    font-size: 25px;
+    text-align: center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(70, 29, 58)
+}
+.nanaO p, .nanaK p, .ren p{
+    font-size: 22px;
+    color:rgb(70, 29, 58);
+    text-align: left;
+}
+.nanaO a, .nanaK a, .ren a{
+    display:inline-block;
+    text-decoration: none;
+    background-color: rgb(70, 29, 58);
+    color: rgb(201, 177, 189);
+    border: 1px;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 15 px;
+}
+.nanaO a:hover, .nanaK a:hover, .ren a:hover{
+    background-color: rgb(126, 42, 83);
+    color: rgb(70, 29, 58);
+}
+.promo{
+    text-align: center;
+    border: 5px;
+    border-radius: 10px;
+    padding-bottom: 5px;
+    background-color: rgb(255, 255, 255);
+}   
+.promo button{
+    text-align: center;
+    background-color: rgb(126, 42, 83);
+    color: rgb(201, 177, 189);
+    border: 5px;
+    border-radius: 15px;
+    padding: 10px 15px;
+}
+.promo p{
+    color: rgb(50, 6, 18);
+    font-size: larger;
+}
+.info{
+    color: aliceblue;
+    border: 6px;
+    background-color: rgb(122, 42, 60);
+    border-radius: 15px;
+    padding-top: 10px;
+}
+.info h3{
+    font-size: larger;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(217, 142, 202);
+}
+.info ul{
+    text-align: left;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(219, 163, 208); 
+    padding-left: 25px;
+}
+.follow{
+    display:inline-block;
+    background-color: rgb(219, 163, 208);
+    border-radius: 7px;
+}
+.follow label{
+    display: block;
+    margin-top: 10px;
+    color: rgb(50, 6, 18);
+}
+.follow p{
+    color: rgb(126, 42, 83);
+    font-size: 25px;
+}
+.follow input{
+    background-color: rgb(246, 205, 237);
+}
+.follow button{
+    text-align: center;
+    background-color: rgb(126, 42, 83);
+    color: rgb(201, 177, 189);
+    border: 5px;
+    border-radius: 15px;
+    padding: 10px 15px;
+}
